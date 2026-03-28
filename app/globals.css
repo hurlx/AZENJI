@@ -1,0 +1,282 @@
+@import "tailwindcss";
+
+:root {
+  --background: white;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: white;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'zentry', sans-serif;
+  user-select: none;
+}
+@font-face {
+  font-family: 'zentry';
+  src: url('/fonts/zentry-Regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Satoshi-Light';
+  src: url('/fonts/fonts/Satoshi-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-display: swap;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Satoshi-LightItalic';
+  src: url('/fonts/fonts/Satoshi-LightItalic.woff2') format('woff2');
+  font-weight: 300;
+  font-display: swap;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Satoshi-Regular';
+  src: url('/fonts/fonts/Satoshi-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Satoshi-Italic';
+  src: url('/fonts/fonts/Satoshi-Italic.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Satoshi-Medium';
+  src: url('/fonts/fonts/Satoshi-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Satoshi-MediumItalic';
+  src: url('/fonts/fonts/Satoshi-MediumItalic.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Satoshi-Bold';
+  src: url('/fonts/fonts/Satoshi-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Satoshi-BoldItalic';
+  src: url('/fonts/fonts/Satoshi-BoldItalic.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Satoshi-Black';
+  src: url('/fonts/Satoshi-Black.woff2') format('woff2');
+  font-weight: 900;
+  font-display: swap;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Satoshi-BlackItalic';
+  src: url('/fonts/fonts/Satoshi-BlackItalic.woff2') format('woff2');
+  font-weight: 900;
+  font-display: swap;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Satoshi-Variable';
+  src: url('/fonts/fonts/Satoshi-Variable.woff2') format('woff2');
+  font-weight: 300 900;
+  font-display: swap;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Satoshi-VariableItalic';
+  src: url('/fonts/fonts/Satoshi-VariableItalic.woff2') format('woff2');
+  font-weight: 300 900;
+  font-display: swap;
+  font-style: italic;
+}
+
+img {
+  -webkit-user-drag: none;
+  -khtml-user-drag: none;
+  -moz-user-drag: none;
+  -o-user-drag: none;
+  user-drag: none;
+  pointer-events: none; /* optional: stops click & drag */
+}
+
+Image {
+    -webkit-user-drag: none;
+  -khtml-user-drag: none;
+  -moz-user-drag: none;
+  -o-user-drag: none;
+  user-drag: none;
+  pointer-events: none; /* optional: stops click & drag */
+
+}
+
+.font-zentry {
+  font-family: 'zentry', sans-serif;
+}
+.font-satoshi-variableItalic {
+  font-family: 'Satoshi-VariableItalic', sans-serif;
+}
+.font-satoshi-variable {
+  font-family: 'Satoshi-Variable', sans-serif;
+}
+.font-satoshi-blackItalic {
+  font-family: 'Satoshi-BlackItalic', sans-serif;
+}
+.font-satoshi-black {
+  font-family: 'Satoshi-Black', sans-serif;
+}
+.font-satoshi-boldItalic {
+  font-family: 'Satoshi-BoldItalic', sans-serif;
+}
+.font-satoshi-bold {
+  font-family: 'Satoshi-Bold', sans-serif;
+}
+.font-satoshi-mediumItalic {
+  font-family: 'Satoshi-MediumItalic', sans-serif;
+}
+.font-satoshi-medium {
+  font-family: 'Satoshi-Medium', sans-serif;
+}
+.font-satoshi-italic {
+  font-family: 'Satoshi-Italic', sans-serif;
+}
+.font-satoshi-regular {
+  font-family: 'Satoshi-Regular', sans-serif;
+}
+.font-satoshi-lightItalic {
+  font-family: 'Satoshi-LightItalic', sans-serif;
+}
+.font-satoshi-light {
+  font-family: 'Satoshi-Light', sans-serif;
+}
+
+@keyframes slide-up {
+  0% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fade {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 1s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+.animate-fade {
+  animation: fade 1.5s ease forwards;
+}
+
+.split-line span {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+.nav-hover-btn {
+    @apply relative ms-10 uppercase text-black after:absolute after:-bottom-0.5 after:left-0 after:h-[2px] after:w-full after:origin-bottom-right after:scale-x-0 after:bg-neutral-800 after:transition-transform after:duration-300 after:ease-[cubic-bezier(0.65_0.05_0.36_1)] hover:after:origin-bottom-left hover:after:scale-x-100 dark:after:bg-black cursor-pointer;
+
+}
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+#highlights {
+  padding: 80px 20px;
+}
+
+#highlights h2 {
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+
+#highlights h3 {
+  font-size: 1.4rem;
+  font-weight: 400;
+  margin-bottom: 40px;
+}
+
+.masonry {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+/* Columns start hidden for GSAP */
+.left-column div,
+.right-column div {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+/* Images scaling */
+.masonry img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+/* MOBILE VERSION */
+@media (max-width: 1024px) {
+  .masonry {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .masonry img {
+    width: 100%;
+  }
+}
+
